@@ -41,3 +41,5 @@ Costi: OSv now works.
 Can we do a copy of the TLS in the boot stack and use that? Use a boot TLS + `uk_ctx` on the boot stack. We pre-initialize it. When scheduling is enabled it will copy the required information to the actual location of TLS. A compile time initialization of a boot TLS.
 
 Look for ISRFLAGS in the source code.
+
+Maybe you can create a similar creation mechanisms for Musl. Libraries should be portable irrespective of pthread being there or not.
